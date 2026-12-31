@@ -1,4 +1,4 @@
-Файлы сайта «Наша маленькая история»
+Файлы сайта
 
 1. Распакуй архив целиком в одну папку.
 2. Не переименовывай файлы: index.html, style.css, script.js, space-song.mp3, world.webp и characters_spritesheet.webp должны лежать рядом.
